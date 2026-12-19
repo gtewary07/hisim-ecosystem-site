@@ -1,33 +1,37 @@
 ---
 layout: page
+eyebrow: Directory
 title: Tools
 permalink: /tools/
-description: Tools in the HISIM ecosystem, with owner, status and links.
+description: HISIM, with its owner, links and status. Other tools are added here only when their owners confirm them.
 ---
 
-Each tool shows two separate status fields. **Availability** says whether you can get the code. **HISIM connection** says how the tool relates to HISIM. A connection marked *tested* has recorded versions and evidence. The original repositories remain the authoritative source for code and documentation.
+> **Draft:** Fields marked "to confirm" are waiting on the HISIM maintainers at UMN.
+{: .draft}
 
-{% include draft-note.html text="Entries are placeholders until each owner confirms its details. Fields shown as unknown or to be confirmed have not been supplied." %}
+## HISIM
 
-<div class="cards">
-{% for tool in site.data.tools %}
-  {% include tool-card.html tool=tool %}
-{% endfor %}
-</div>
+HISIM is an open-source analytical simulation framework for heterogeneous 2D, 2.5D, 3D and 3.5D chiplet-based AI computing systems. It predicts power, temperature, performance, area and cost from one set of inputs.
 
-## Status definitions
-
-| Availability | Meaning |
+| Field | Details |
 | --- | --- |
-| Released | The owner publishes a tagged release or states a stable version. |
-| Public development | Code is public but has no formal release. |
-| Not yet public | Exists but is not public. Named here only if the owner agrees. |
-| Unknown | The owner has not confirmed. |
+| Owner | University of Minnesota (UMN) |
+| Maintainer and help route | To confirm |
+| Code | [github.com/mec-UMN/HISIM]({{ site.hisim_url }}) |
+| Documentation | Included in the repository; direct link to confirm |
+| Papers | See [Publications]({{ '/' | relative_url }}#publications) on the home page |
+| License | To confirm |
+| Release or commit used on this site | To confirm |
+| Availability | Open source, public repository |
+| HISIM connection | Core (this is HISIM itself) |
+| Example | See [Get Started]({{ '/get-started/' | relative_url }}) |
+| Last reviewed | Not yet reviewed by the owner |
 
-| HISIM connection | Meaning |
-| --- | --- |
-| Core | Part of HISIM itself. |
-| Tested | Integrated and run with HISIM; tool and HISIM versions and evidence are recorded. |
-| Experimental | A prototype link exists, without full evidence of correct results. |
-| Planned | Intended but not yet built or verified. |
-| Not assessed | Nobody has examined the link yet. |
+The HISIM repository stays the authoritative source for code and documentation. This page links to it and does not copy it.
+
+## Adding more tools
+
+Related tools will be listed here once their owners confirm the details. Each entry uses the same fields as the table above, plus two separate status labels:
+
+- **Availability:** released, public development, not yet public, or unknown.
+- **HISIM connection:** core, tested, experimental, planned, or not assessed. A connection is called *tested* only when tool and HISIM versions and evidence are recorded.

@@ -1,9 +1,29 @@
-<footer class="site-footer h-card">
-  <div class="wrapper">
-    <p>
-      <a href="{{ site.repo_url }}">Site source on GitHub</a> &middot;
-      <a href="{{ '/contribute/' | relative_url }}">Report an issue or contribute</a>
-    </p>
-    <p class="last-reviewed">Last content review: {{ site.last_reviewed }}. Site content license: to be confirmed.</p>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">HISIM Ecosystem</p>
+      <p class="muted">Resources for AI workload and chiplet design studies. The HISIM repository remains the authoritative source.</p>
+    </div>
+    <div>
+      <p class="footer-head">Pages</p>
+      <ul class="footer-links">
+        <li><a href="{{ '/get-started/' | relative_url }}">Get Started</a></li>
+        <li><a href="{{ '/tools/' | relative_url }}">Tools</a></li>
+        <li><a href="{{ '/contribute/' | relative_url }}">Contribute</a></li>
+        <li><a href="{{ '/roadmap/' | relative_url }}">Roadmap</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-head">Links</p>
+      <ul class="footer-links">
+        <li><a href="{{ site.hisim_url }}" rel="noopener">HISIM repository</a></li>
+        <li><a href="{{ site.repo_url }}" rel="noopener">Site source</a></li>
+        <li><a href="{{ site.repo_url }}/issues" rel="noopener">Report a site problem</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>Last content review: {{ site.last_reviewed }}</span>
+    <span>Site content license: to be confirmed</span>
   </div>
 </footer>

@@ -1,0 +1,24 @@
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
+      <span class="brand-mark" aria-hidden="true"><svg width="22" height="22"><use href="#i-chip"/></svg></span>
+      <span class="brand-name">HISIM <span>Ecosystem</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      {% for path in site.header_pages %}
+        {% assign p = site.pages | where: "path", path | first %}
+        {% if p %}<a class="nav-link{% if page.url == p.url %} active{% endif %}" href="{{ p.url | relative_url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ p.title }}</a>{% endif %}
+      {% endfor %}
+      <a class="nav-link nav-gh" href="{{ site.hisim_url }}" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-github"/></svg> HISIM on GitHub</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+        <svg width="20" height="20" class="icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg width="20" height="20" class="icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>

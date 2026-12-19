@@ -1,24 +1,18 @@
 title: HISIM Ecosystem
-description: Tools, examples and resources for AI workload and chiplet design studies.
+description: Explore HISIM, an open-source simulator for AI chiplet system design. Find code and documentation, run examples, and contribute.
 
-# Replace <owner> with the GitHub account or organization that owns the repository.
-url: "https://<owner>.github.io"
+url: "https://gtewary07.github.io"
 baseurl: "/hisim-ecosystem-site"
+repo_url: "https://github.com/gtewary07/hisim-ecosystem-site"
+hisim_url: "https://github.com/mec-UMN/HISIM"
 
 theme: minima
 markdown: kramdown
 
-# Repository links used in the footer and Contribute page.
-# Replace <owner> before publishing.
-repo_url: "https://github.com/<owner>/hisim-ecosystem-site"
-
-# Show draft banners on pages. Set to false (or delete the banners) before launch.
-show_draft_notes: true
-
-# Last content review date, shown in the footer. Update on each content change.
+# Last content review date, shown in the footer. Update when content changes.
 last_reviewed: "2026-12-19"
 
-# Navigation: minima shows these pages, in this order, in the header.
+# Pages shown in the header menu, in this order.
 header_pages:
   - get-started.md
   - tools.md

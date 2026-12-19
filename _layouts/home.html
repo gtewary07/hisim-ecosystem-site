@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">{{ page.eyebrow }}</p>
+      <h1>{{ page.headline_start }} <span class="grad">{{ page.headline_accent }}</span></h1>
+      <p class="lead">{{ page.description }}</p>
+      <div class="actions">
+        <a class="btn" href="{{ '/get-started/' | relative_url }}">Get Started</a>
+        <a class="btn secondary" href="{{ '/tools/' | relative_url }}">Explore Tools</a>
+        <a class="btn secondary" href="{{ '/contribute/' | relative_url }}">Contribute</a>
+      </div>
+      <p class="pills"><span>2D</span><span>2.5D</span><span>3D</span><span>3.5D</span></p>
+    </div>
+    {% include hero-art.html %}
+  </div>
+</section>
+<div class="container prose">
+  {{ content }}
+</div>
