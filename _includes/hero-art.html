@@ -1,38 +1,32 @@
 <figure class="hero-art">
   <svg viewBox="0 0 520 380" role="img" aria-labelledby="hero-t hero-d">
     <title id="hero-t">A 2.5D chiplet package</title>
-    <desc id="hero-d">Two compute chiplets, a CPU tile and an SRAM tile connect through a network hub to two memory tiles on a shared interposer. Animated lines show data moving between them.</desc>
+    <desc id="hero-d">Four in-memory-computing chiplets connect through a central network hub on a shared interposer. Animated lines show data moving between them.</desc>
     <rect x="10" y="24" width="500" height="340" rx="26" fill="var(--surface-2)" stroke="var(--border)" stroke-width="2"/>
     <rect x="36" y="52" width="448" height="284" rx="16" fill="var(--tint)" stroke="var(--border)"/>
     <g fill="none" stroke="var(--brand)" stroke-width="2.4" stroke-linecap="round">
-      <path class="flow" d="M200 134 C 222 134 222 195 244 195"/>
-      <path class="flow" d="M200 256 C 222 256 222 195 244 195"/>
-      <path class="flow" d="M336 195 C 358 195 358 134 380 134"/>
-      <path class="flow" d="M336 195 C 358 195 358 256 380 256"/>
-      <path class="flow" d="M290 146 V165"/>
-      <path class="flow" d="M290 225 V240"/>
+      <path class="flow" d="M186 134 C 202 134 202 195 218 195"/>
+      <path class="flow" d="M186 256 C 202 256 202 195 218 195"/>
+      <path class="flow" d="M302 195 C 318 195 318 134 334 134"/>
+      <path class="flow" d="M302 195 C 318 195 318 256 334 256"/>
     </g>
     <g font-family="var(--font)" text-anchor="middle">
-      <rect class="pulse" x="60" y="86" width="140" height="96" rx="12" fill="var(--brand)"/>
-      <text x="130" y="130" fill="var(--brand-ink)" font-weight="700" font-size="15">Compute</text>
-      <text x="130" y="150" fill="var(--brand-ink)" font-size="11.5">systolic array / IMC</text>
-      <rect class="pulse" x="60" y="208" width="140" height="96" rx="12" fill="var(--brand)" style="animation-delay:.8s"/>
-      <text x="130" y="252" fill="var(--brand-ink)" font-weight="700" font-size="15">Compute</text>
-      <text x="130" y="272" fill="var(--brand-ink)" font-size="11.5">systolic array / IMC</text>
-      <rect x="244" y="82" width="92" height="64" rx="10" fill="var(--surface)" stroke="var(--brand-2)" stroke-width="2.4"/>
-      <text x="290" y="120" fill="var(--text)" font-weight="700" font-size="13.5">RISC-V CPU</text>
-      <rect x="244" y="224" width="92" height="64" rx="10" fill="var(--surface)" stroke="var(--brand-2)" stroke-width="2.4"/>
-      <text x="290" y="262" fill="var(--text)" font-weight="700" font-size="13.5">SRAM</text>
-      <rect x="244" y="165" width="92" height="60" rx="10" fill="var(--accent)"/>
-      <text x="290" y="191" fill="#1b2430" font-weight="800" font-size="14">NoC / NoP</text>
-      <text x="290" y="208" fill="#1b2430" font-size="11">network</text>
-      <rect class="pulse" x="380" y="86" width="86" height="96" rx="12" fill="var(--brand-2)" style="animation-delay:.4s"/>
-      <text x="423" y="130" fill="var(--brand-ink)" font-weight="700" font-size="15">DDR</text>
-      <text x="423" y="150" fill="var(--brand-ink)" font-size="11.5">memory</text>
-      <rect class="pulse" x="380" y="208" width="86" height="96" rx="12" fill="var(--brand-2)" style="animation-delay:1.2s"/>
-      <text x="423" y="252" fill="var(--brand-ink)" font-weight="700" font-size="15">DDR</text>
-      <text x="423" y="272" fill="var(--brand-ink)" font-size="11.5">memory</text>
+      <rect class="pulse" x="56" y="86" width="130" height="96" rx="12" fill="var(--brand)"/>
+      <text x="121" y="130" fill="var(--brand-ink)" font-weight="700" font-size="15">IMC chiplet</text>
+      <text x="121" y="150" fill="var(--brand-ink)" font-size="11.5">compute</text>
+      <rect class="pulse" x="56" y="208" width="130" height="96" rx="12" fill="var(--brand)" style="animation-delay:.8s"/>
+      <text x="121" y="252" fill="var(--brand-ink)" font-weight="700" font-size="15">IMC chiplet</text>
+      <text x="121" y="272" fill="var(--brand-ink)" font-size="11.5">compute</text>
+      <rect class="pulse" x="334" y="86" width="130" height="96" rx="12" fill="var(--brand-2)" style="animation-delay:.4s"/>
+      <text x="399" y="130" fill="var(--brand-ink)" font-weight="700" font-size="15">IMC chiplet</text>
+      <text x="399" y="150" fill="var(--brand-ink)" font-size="11.5">compute</text>
+      <rect class="pulse" x="334" y="208" width="130" height="96" rx="12" fill="var(--brand-2)" style="animation-delay:1.2s"/>
+      <text x="399" y="252" fill="var(--brand-ink)" font-weight="700" font-size="15">IMC chiplet</text>
+      <text x="399" y="272" fill="var(--brand-ink)" font-size="11.5">compute</text>
+      <rect x="218" y="160" width="84" height="70" rx="10" fill="var(--accent)"/>
+      <text x="260" y="191" fill="#1b2430" font-weight="800" font-size="14">NoC / NoP</text>
+      <text x="260" y="210" fill="#1b2430" font-size="11">network</text>
     </g>
   </svg>
-  <figcaption>Illustration of a heterogeneous 2.5D package, the kind of system HISIM models.</figcaption>
+  <figcaption>Illustration of a 2.5D package with in-memory-computing chiplets, the kind of system HISIM models.</figcaption>
 </figure>

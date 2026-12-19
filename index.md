@@ -9,56 +9,43 @@ description: Explore HISIM and related resources for AI workload and chiplet des
 
 ## What is HISIM?
 
-HISIM is an open-source analytical simulation framework for heterogeneous 2D, 2.5D, 3D and 3.5D chiplet-based AI computing systems. Instead of hours-long cycle-level simulation, it uses closed-form analytical models, so you can compare many designs in minutes during early-stage design space exploration.
+HISIM is an open-source benchmark tool for 2.5D and 3D heterogeneous integration of AI computing systems. It is a suite of analytical performance models that connect algorithm and design choices directly to system metrics such as power, performance and area. HISIM covers computing units, the network-on-chip (NoC) and the network-on-package (NoP), and adds rapid thermal simulation.
 
-The code is on [GitHub]({{ site.hisim_url }}). It was developed at the University of Minnesota with collaborators at Arizona State University and IBM Research.
+Because the models are analytical, HISIM is 10⁴ to 10⁶ times faster than state-of-the-art AI benchmark tools at power, performance and area evaluation, while preserving model scalability and accuracy. The [code is on GitHub]({{ site.hisim_url }}) with a quick tutorial.
 
 ## HISIM at a glance
 
 | Topic | Detail |
 | --- | --- |
-| Integration styles | 2D, 2.5D, 3D and 3.5D chiplet systems |
-| Speed | Under 2 seconds per configuration, even for large language models |
-| Speed-up | Up to 10⁵× faster than prior tools on the modeled components |
-| Memory | Kilobytes per run, up to 10⁸× fewer memory resources than prior tools |
-| Inputs | 50+ architectural parameters in structured configuration files |
-| Workloads | 19+ AI layer types, including large language models, through ONNX-MLIR |
-| Results | Power, Temperature, Performance, Area and Cost (PTPAC) |
+| Integration styles | Logic-on-logic systems across 2D, 2.5D and 3D integration |
+| Speed | 10⁴ to 10⁶ times faster than prior benchmark tools in power, performance and area evaluation |
+| System metrics | Latency, energy consumption and data movement |
+| Models | In-memory computing (IMC) chiplets, 2D network-on-chip, 2.5D network-on-package |
+| Thermal | Fast static thermal prediction with a coarse-mesh finite-element method |
+| Validation | Design synthesis, numerical simulation, published silicon data and other simulators |
+| Test workloads | Deep neural networks, transformers and graph neural networks |
 
-Figures are from the HISIM 2.0 paper listed under Publications below.
+Figures are from the HISIM paper listed on the [Tools]({{ '/tools/' | relative_url }}) page.
 
 ## How a study works
 
-1. **Bring an AI model.** Import a model through the ONNX-MLIR compiler pipeline. Models from HuggingFace and the ONNX Model Zoo are supported, covering CNNs, vision transformers and LLMs.
-2. **Describe the hardware.** Choose compute tiles (systolic arrays, analog in-memory computing, RISC-V CPUs), memory tiles (on-chip SRAM and off-chip DDR) and network links (2D network-on-chip and 2.5D network-on-package).
-3. **Evaluate.** HISIM runs closed-form models for compute, memory, network, thermal behavior and manufacturing cost.
-4. **Read the trade-offs.** Compare candidate designs on power, temperature, performance, area and cost together.
-
-## What you can explore
-
-- Best chiplet sizes for a workload.
-- How much on-chip memory to allocate.
-- Network-on-chip topologies.
-- Heterogeneous memory tile configurations.
-- The effect of advanced packaging on system-level performance.
+1. **Provide an AI model profile.** Describe the model and how it is mapped onto the hardware.
+2. **Choose the system.** Set the computing chiplets, array sizes, network topology, memory and the 2.5D or 3D packaging technology.
+3. **Predict performance.** HISIM's analytical models estimate end-to-end latency, energy and data movement for the chiplets and for NoC and NoP communication.
+4. **Check thermals.** Run the thermal analysis to see the limits of dense 2.5D and 3D integration.
 
 ## Who it is for
 
-- **Architecture researchers** explore chiplet architectures before the detailed architecture is defined.
-- **Compiler developers** try workload mapping strategies and see their system-level effect.
-- **Technology developers** benchmark how advanced packaging changes system performance.
-- **Optimizer frameworks** use HISIM as a fast analytical backbone for sample-efficient search.
+- **Architecture researchers** explore design options before the detailed architecture is defined.
+- **Compiler developers** optimize how AI workloads are mapped onto chiplet systems.
+- **Technology developers** benchmark the impact of 2.5D and 3D packaging technology.
 
-## Publications
-
-1. P. Nalla, N. K. Cherukuri, T. Kekre, et al., and Y. Cao, "HISIM 2.0: A Fast and Scalable DSE Framework for Heterogeneous 2.5D/3D/3.5D Chiplet-based AI Computing," manuscript submitted to ACM, 2026.
-2. Z. Wang, P. S. Nalla, J. Sun, et al., and Y. Cao, "HISIM: Analytical Performance Modeling and Design Space Exploration of 2.5D/3D Integration for AI Computing," *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems*, vol. 44, no. 8, August 2025.
-
-## Next steps
+## Explore the site
 
 [Get Started]({{ '/get-started/' | relative_url }}){: .btn}
 [Explore Tools]({{ '/tools/' | relative_url }}){: .btn .secondary}
-[Contribute]({{ '/contribute/' | relative_url }}){: .btn .secondary}
+[News]({{ '/news/' | relative_url }}){: .btn .secondary}
+[Contributors]({{ '/contributors/' | relative_url }}){: .btn .secondary}
 
-> **Draft:** The site name and wording are awaiting confirmation from the project leads. Participant names and affiliations will be added only after each lead confirms them.
+> **Draft:** The site name and wording are awaiting confirmation from the project leads.
 {: .draft}

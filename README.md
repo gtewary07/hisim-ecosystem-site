@@ -16,8 +16,8 @@ Every page is a plain Markdown file. Edit the text, save, and the site rebuilds.
 | `index.md` | Home |
 | `get-started.md` | Get Started |
 | `tools.md` | Tools |
-| `contribute.md` | Contribute |
-| `roadmap.md` | Roadmap |
+| `news.md` | News (newest first; add a bullet at the top) |
+| `contributors.md` | Contributors (faculty and students) |
 
 Markdown cheat sheet:
 

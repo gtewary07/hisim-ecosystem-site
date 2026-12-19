@@ -16,8 +16,8 @@ last_reviewed: "2026-12-19"
 header_pages:
   - get-started.md
   - tools.md
-  - contribute.md
-  - roadmap.md
+  - news.md
+  - contributors.md
 
 plugins:
   - jekyll-seo-tag
