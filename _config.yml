@@ -1,0 +1,37 @@
+title: HISIM Ecosystem
+description: Tools, examples and resources for AI workload and chiplet design studies.
+
+# Replace <owner> with the GitHub account or organization that owns the repository.
+url: "https://<owner>.github.io"
+baseurl: "/hisim-ecosystem-site"
+
+theme: minima
+markdown: kramdown
+
+# Repository links used in the footer and Contribute page.
+# Replace <owner> before publishing.
+repo_url: "https://github.com/<owner>/hisim-ecosystem-site"
+
+# Show draft banners on pages. Set to false (or delete the banners) before launch.
+show_draft_notes: true
+
+# Last content review date, shown in the footer. Update on each content change.
+last_reviewed: "2026-12-19"
+
+# Navigation: minima shows these pages, in this order, in the header.
+header_pages:
+  - get-started.md
+  - tools.md
+  - contribute.md
+  - roadmap.md
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github
