@@ -2,7 +2,7 @@ title: HISIM Ecosystem
 description: Tools, examples and resources for AI workload and chiplet design studies.
 
 # Replace <owner> with the GitHub account or organization that owns the repository.
-url: "https://<owner>.github.io"
+url: "https://gtewary.github.io"
 baseurl: "/hisim-ecosystem-site"
 
 theme: minima
@@ -10,7 +10,7 @@ markdown: kramdown
 
 # Repository links used in the footer and Contribute page.
 # Replace <owner> before publishing.
-repo_url: "https://github.com/<owner>/hisim-ecosystem-site"
+repo_url: "https://github.com/gtewary/hisim-ecosystem-site"
 
 # Show draft banners on pages. Set to false (or delete the banners) before launch.
 show_draft_notes: true
