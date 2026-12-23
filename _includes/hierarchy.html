@@ -1,0 +1,55 @@
+<figure class="zoom">
+  <div class="zoom-steps">
+    <div class="zoom-step">
+      <svg viewBox="0 0 120 90" aria-hidden="true">
+        <rect x="4" y="6" width="112" height="78" rx="6" class="z-sub"/>
+        <rect x="14" y="14" width="92" height="62" rx="3" class="z-si"/>
+        <path d="M50 30H70M50 60H70M37 42V48M83 42V48" class="z-link"/>
+        <rect x="22" y="20" width="28" height="22" rx="2" class="z-die"/>
+        <rect x="70" y="20" width="28" height="22" rx="2" class="z-die"/>
+        <rect x="22" y="48" width="28" height="22" rx="2" class="z-die"/>
+        <rect x="70" y="48" width="28" height="22" rx="2" class="z-die z-hi"/>
+      </svg>
+      <p class="z-level"><span>L1</span> Package</p>
+      <p class="z-text">Chiplets joined by a network-on-package (NoP).</p>
+    </div>
+    <div class="zoom-step">
+      <svg viewBox="0 0 120 90" aria-hidden="true">
+        <rect x="18" y="4" width="84" height="82" rx="4" class="z-die"/>
+        <path d="M45 30H75M45 60H75M40 35V55M80 35V55" class="z-link"/>
+        <rect x="28" y="14" width="26" height="26" rx="2" class="z-tile"/>
+        <rect x="66" y="14" width="26" height="26" rx="2" class="z-tile z-hi"/>
+        <rect x="28" y="50" width="26" height="26" rx="2" class="z-tile"/>
+        <rect x="66" y="50" width="26" height="26" rx="2" class="z-tile"/>
+        <circle cx="60" cy="45" r="4" class="z-router"/>
+      </svg>
+      <p class="z-level"><span>L2</span> Chiplet</p>
+      <p class="z-text">Tiles and peripherals joined by a network-on-chip (NoC).</p>
+    </div>
+    <div class="zoom-step">
+      <svg viewBox="0 0 120 90" aria-hidden="true">
+        <rect x="10" y="4" width="100" height="82" rx="4" class="z-tile"/>
+        <rect x="16" y="10" width="12" height="70" rx="2" class="z-buf"/>
+        <rect x="92" y="10" width="12" height="70" rx="2" class="z-buf"/>
+        <path d="M34 45H86" class="z-link"/>
+        <rect x="36" y="12" width="20" height="26" rx="2" class="z-pe z-hi"/>
+        <rect x="64" y="12" width="20" height="26" rx="2" class="z-pe"/>
+        <rect x="36" y="52" width="20" height="26" rx="2" class="z-pe"/>
+        <rect x="64" y="52" width="20" height="26" rx="2" class="z-pe"/>
+      </svg>
+      <p class="z-level"><span>L3</span> Tile</p>
+      <p class="z-text">Processing elements (PEs) on a bus, with buffers and an accumulator.</p>
+    </div>
+    <div class="zoom-step">
+      <svg viewBox="0 0 120 90" aria-hidden="true">
+        <rect x="14" y="4" width="92" height="82" rx="4" class="z-pe"/>
+        <rect x="20" y="10" width="10" height="56" rx="2" class="z-buf"/>
+        <rect x="36" y="70" width="64" height="10" rx="2" class="z-buf"/>
+        <path d="M36 14H100M36 22H100M36 30H100M36 38H100M36 46H100M36 54H100M36 62H100M40 10V66M48 10V66M56 10V66M64 10V66M72 10V66M80 10V66M88 10V66M96 10V66" class="z-xbar"/>
+      </svg>
+      <p class="z-level"><span>L4</span> Processing element</p>
+      <p class="z-text">A systolic array or an in-memory-computing crossbar with ADCs and decoders.</p>
+    </div>
+  </div>
+  <figcaption>After Fig. 4 of the HISIM paper. Each level zooms into the highlighted block of the one before.</figcaption>
+</figure>

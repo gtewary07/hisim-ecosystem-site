@@ -31,6 +31,31 @@
   function onScroll() { if (header) header.classList.toggle('scrolled', window.scrollY > 8); }
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
+  /* "On this page" menu built from the page's section headings, with the current one highlighted. */
+  var toc = doc.getElementById('toc'), layout = doc.querySelector('.page-layout');
+  if (toc && layout) {
+    var heads = [].slice.call(layout.querySelectorAll('.prose > h2[id]'));
+    if (heads.length >= 2) {
+      var list = toc.querySelector('ol');
+      heads.forEach(function (h) {
+        var li = doc.createElement('li'), a = doc.createElement('a');
+        a.href = '#' + h.id; a.textContent = h.textContent;
+        li.appendChild(a); list.appendChild(li);
+      });
+      toc.hidden = false; layout.classList.add('has-toc');
+      var links = [].slice.call(list.querySelectorAll('a'));
+      if ('IntersectionObserver' in window) {
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (!e.isIntersecting) return;
+            links.forEach(function (l) { l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id); });
+          });
+        }, { rootMargin: '-15% 0px -70% 0px' });
+        heads.forEach(function (h) { spy.observe(h); });
+      }
+    }
+  }
+
   /* Fade-in on scroll for every block of page content. */
   var blocks = [].slice.call(doc.querySelectorAll('.prose > *'));
   blocks.forEach(function (el) { el.classList.add('reveal'); });

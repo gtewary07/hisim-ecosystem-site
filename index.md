@@ -13,6 +13,18 @@ HISIM is an open-source benchmark tool for 2.5D and 3D heterogeneous integration
 
 Because the models are analytical, HISIM is 10⁴ to 10⁶ times faster than state-of-the-art AI benchmark tools at power, performance and area evaluation, while preserving model scalability and accuracy. The [code is on GitHub]({{ site.hisim_url }}) with a quick tutorial.
 
+## Inside HISIM
+
+HISIM has four engines: computing, network, interconnection and reliability. They take inputs about technology, design configuration, AI algorithms and mapping methods, and together predict system performance and the thermal map.
+
+{% include framework.html %}
+
+## From package to processing element
+
+HISIM models a system as a hierarchy. A package holds chiplets joined by a network-on-package. Each chiplet holds tiles joined by a network-on-chip. Each tile holds processing elements, buffers and an accumulator, and each processing element is a systolic array or an in-memory-computing crossbar.
+
+{% include hierarchy.html %}
+
 ## HISIM at a glance
 
 | Topic | Detail |

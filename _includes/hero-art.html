@@ -1,32 +1,259 @@
 <figure class="hero-art">
-  <svg viewBox="0 0 520 380" role="img" aria-labelledby="hero-t hero-d">
-    <title id="hero-t">A 2.5D chiplet package</title>
-    <desc id="hero-d">Four in-memory-computing chiplets connect through a central network hub on a shared interposer. Animated lines show data moving between them.</desc>
-    <rect x="10" y="24" width="500" height="340" rx="26" fill="var(--surface-2)" stroke="var(--border)" stroke-width="2"/>
-    <rect x="36" y="52" width="448" height="284" rx="16" fill="var(--tint)" stroke="var(--border)"/>
-    <g fill="none" stroke="var(--brand)" stroke-width="2.4" stroke-linecap="round">
-      <path class="flow" d="M186 134 C 202 134 202 195 218 195"/>
-      <path class="flow" d="M186 256 C 202 256 202 195 218 195"/>
-      <path class="flow" d="M302 195 C 318 195 318 134 334 134"/>
-      <path class="flow" d="M302 195 C 318 195 318 256 334 256"/>
-    </g>
-    <g font-family="var(--font)" text-anchor="middle">
-      <rect class="pulse" x="56" y="86" width="130" height="96" rx="12" fill="var(--brand)"/>
-      <text x="121" y="130" fill="var(--brand-ink)" font-weight="700" font-size="15">IMC chiplet</text>
-      <text x="121" y="150" fill="var(--brand-ink)" font-size="11.5">compute</text>
-      <rect class="pulse" x="56" y="208" width="130" height="96" rx="12" fill="var(--brand)" style="animation-delay:.8s"/>
-      <text x="121" y="252" fill="var(--brand-ink)" font-weight="700" font-size="15">IMC chiplet</text>
-      <text x="121" y="272" fill="var(--brand-ink)" font-size="11.5">compute</text>
-      <rect class="pulse" x="334" y="86" width="130" height="96" rx="12" fill="var(--brand-2)" style="animation-delay:.4s"/>
-      <text x="399" y="130" fill="var(--brand-ink)" font-weight="700" font-size="15">IMC chiplet</text>
-      <text x="399" y="150" fill="var(--brand-ink)" font-size="11.5">compute</text>
-      <rect class="pulse" x="334" y="208" width="130" height="96" rx="12" fill="var(--brand-2)" style="animation-delay:1.2s"/>
-      <text x="399" y="252" fill="var(--brand-ink)" font-weight="700" font-size="15">IMC chiplet</text>
-      <text x="399" y="272" fill="var(--brand-ink)" font-size="11.5">compute</text>
-      <rect x="218" y="160" width="84" height="70" rx="10" fill="var(--accent)"/>
-      <text x="260" y="191" fill="#1b2430" font-weight="800" font-size="14">NoC / NoP</text>
-      <text x="260" y="210" fill="#1b2430" font-size="11">network</text>
-    </g>
+  <svg class="pkg" viewBox="0 0 610 300" role="img" aria-labelledby="pkg-t pkg-d">
+    <title id="pkg-t">A 2.5D/3D heterogeneous chiplet package</title>
+    <desc id="pkg-d">Isometric drawing after Fig. 1 of the HISIM paper: a four-tier 3D chiplet stack joined by through-silicon vias and a 2D chiplet, both on a silicon interposer on a packaging substrate, connected by 2.5D interconnect links. Animated pulses show data moving across the links and up the stack.</desc>
+    <ellipse cx="136.5" cy="160.2" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="148.5" cy="167.2" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="160.5" cy="174.1" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="172.4" cy="180.9" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="184.4" cy="187.9" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="196.3" cy="194.8" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="208.3" cy="201.7" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="220.2" cy="208.6" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="232.2" cy="215.4" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="244.1" cy="222.3" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="256.1" cy="229.2" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="268.0" cy="236.2" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="280.0" cy="243.1" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="291.9" cy="249.9" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="303.9" cy="256.8" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="315.8" cy="263.8" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="327.8" cy="270.7" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="463.2" cy="194.8" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="451.3" cy="201.7" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="439.3" cy="208.6" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="427.4" cy="215.4" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="415.4" cy="222.3" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="403.5" cy="229.2" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="391.5" cy="236.2" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="379.5" cy="243.1" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="367.6" cy="249.9" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="355.6" cy="256.8" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="343.7" cy="263.8" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <ellipse cx="331.7" cy="270.7" rx="3.2" ry="2.4" fill="var(--bump)" opacity=".9"/>
+    <polygon points="130.6,154.5 329.8,269.5 329.8,258.0 130.6,143.0" fill="var(--sub-l)"/>
+    <polygon points="469.2,189.0 329.8,269.5 329.8,258.0 469.2,177.5" fill="var(--sub-r)"/>
+    <polygon points="270.0,62.5 469.2,177.5 329.8,258.0 130.6,143.0" fill="var(--sub-top)"/>
+    <polygon points="158.5,143.0 329.8,241.9 329.8,235.0 158.5,136.1" fill="var(--si-l)"/>
+    <polygon points="441.3,177.5 329.8,241.9 329.8,235.0 441.3,170.6" fill="var(--si-r)"/>
+    <polygon points="270.0,71.7 441.3,170.6 329.8,235.0 158.5,136.1" fill="var(--si-top)"/>
+    <circle cx="197.3" cy="126.9" r="1.7" fill="var(--bump)"/>
+    <circle cx="204.3" cy="130.9" r="1.7" fill="var(--bump)"/>
+    <circle cx="211.2" cy="134.9" r="1.7" fill="var(--bump)"/>
+    <circle cx="218.2" cy="139.0" r="1.7" fill="var(--bump)"/>
+    <circle cx="225.2" cy="143.0" r="1.7" fill="var(--bump)"/>
+    <circle cx="232.2" cy="147.0" r="1.7" fill="var(--bump)"/>
+    <circle cx="239.1" cy="151.1" r="1.7" fill="var(--bump)"/>
+    <circle cx="246.1" cy="155.1" r="1.7" fill="var(--bump)"/>
+    <circle cx="253.1" cy="159.1" r="1.7" fill="var(--bump)"/>
+    <circle cx="260.0" cy="163.1" r="1.7" fill="var(--bump)"/>
+    <circle cx="332.7" cy="123.4" r="1.7" fill="var(--bump)"/>
+    <circle cx="325.8" cy="127.5" r="1.7" fill="var(--bump)"/>
+    <circle cx="318.8" cy="131.5" r="1.7" fill="var(--bump)"/>
+    <circle cx="311.8" cy="135.5" r="1.7" fill="var(--bump)"/>
+    <circle cx="304.9" cy="139.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="297.9" cy="143.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="290.9" cy="147.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="283.9" cy="151.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="277.0" cy="155.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="270.0" cy="159.7" r="1.7" fill="var(--bump)"/>
+    <polygon points="194.3,123.5 262.0,162.5 262.0,153.3 194.3,114.3" fill="var(--die-l)"/>
+    <polygon points="335.7,120.0 262.0,162.5 262.0,153.3 335.7,110.8" fill="var(--die-r)"/>
+    <polygon points="268.0,71.7 335.7,110.8 262.0,153.3 194.3,114.3" fill="var(--die-a)"/>
+    <circle cx="197.3" cy="114.2" r="1.7" fill="var(--bump)"/>
+    <circle cx="204.3" cy="118.3" r="1.7" fill="var(--bump)"/>
+    <circle cx="211.2" cy="122.3" r="1.7" fill="var(--bump)"/>
+    <circle cx="218.2" cy="126.3" r="1.7" fill="var(--bump)"/>
+    <circle cx="225.2" cy="130.3" r="1.7" fill="var(--bump)"/>
+    <circle cx="232.2" cy="134.4" r="1.7" fill="var(--bump)"/>
+    <circle cx="239.1" cy="138.4" r="1.7" fill="var(--bump)"/>
+    <circle cx="246.1" cy="142.4" r="1.7" fill="var(--bump)"/>
+    <circle cx="253.1" cy="146.4" r="1.7" fill="var(--bump)"/>
+    <circle cx="260.0" cy="150.5" r="1.7" fill="var(--bump)"/>
+    <circle cx="332.7" cy="110.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="325.8" cy="114.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="318.8" cy="118.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="311.8" cy="122.9" r="1.7" fill="var(--bump)"/>
+    <circle cx="304.9" cy="126.9" r="1.7" fill="var(--bump)"/>
+    <circle cx="297.9" cy="130.9" r="1.7" fill="var(--bump)"/>
+    <circle cx="290.9" cy="134.9" r="1.7" fill="var(--bump)"/>
+    <circle cx="283.9" cy="139.0" r="1.7" fill="var(--bump)"/>
+    <circle cx="277.0" cy="143.0" r="1.7" fill="var(--bump)"/>
+    <circle cx="270.0" cy="147.0" r="1.7" fill="var(--bump)"/>
+    <polygon points="194.3,110.8 262.0,149.9 262.0,140.7 194.3,101.6" fill="var(--die-l)"/>
+    <polygon points="335.7,107.3 262.0,149.9 262.0,140.7 335.7,98.2" fill="var(--die-r)"/>
+    <polygon points="268.0,59.1 335.7,98.2 262.0,140.7 194.3,101.6" fill="var(--die-b)"/>
+    <circle cx="197.3" cy="101.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="204.3" cy="105.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="211.2" cy="109.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="218.2" cy="113.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="225.2" cy="117.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="232.2" cy="121.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="239.1" cy="125.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="246.1" cy="129.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="253.1" cy="133.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="260.0" cy="137.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="332.7" cy="98.1" r="1.7" fill="var(--bump)"/>
+    <circle cx="325.8" cy="102.2" r="1.7" fill="var(--bump)"/>
+    <circle cx="318.8" cy="106.2" r="1.7" fill="var(--bump)"/>
+    <circle cx="311.8" cy="110.2" r="1.7" fill="var(--bump)"/>
+    <circle cx="304.9" cy="114.3" r="1.7" fill="var(--bump)"/>
+    <circle cx="297.9" cy="118.3" r="1.7" fill="var(--bump)"/>
+    <circle cx="290.9" cy="122.3" r="1.7" fill="var(--bump)"/>
+    <circle cx="283.9" cy="126.3" r="1.7" fill="var(--bump)"/>
+    <circle cx="277.0" cy="130.3" r="1.7" fill="var(--bump)"/>
+    <circle cx="270.0" cy="134.4" r="1.7" fill="var(--bump)"/>
+    <polygon points="194.3,98.2 262.0,137.2 262.0,128.0 194.3,89.0" fill="var(--die-l)"/>
+    <polygon points="335.7,94.7 262.0,137.2 262.0,128.0 335.7,85.5" fill="var(--die-r)"/>
+    <polygon points="268.0,46.4 335.7,85.5 262.0,128.0 194.3,89.0" fill="var(--die-a)"/>
+    <circle cx="197.3" cy="88.9" r="1.7" fill="var(--bump)"/>
+    <circle cx="204.3" cy="93.0" r="1.7" fill="var(--bump)"/>
+    <circle cx="211.2" cy="97.0" r="1.7" fill="var(--bump)"/>
+    <circle cx="218.2" cy="101.0" r="1.7" fill="var(--bump)"/>
+    <circle cx="225.2" cy="105.1" r="1.7" fill="var(--bump)"/>
+    <circle cx="232.2" cy="109.1" r="1.7" fill="var(--bump)"/>
+    <circle cx="239.1" cy="113.1" r="1.7" fill="var(--bump)"/>
+    <circle cx="246.1" cy="117.1" r="1.7" fill="var(--bump)"/>
+    <circle cx="253.1" cy="121.2" r="1.7" fill="var(--bump)"/>
+    <circle cx="260.0" cy="125.2" r="1.7" fill="var(--bump)"/>
+    <circle cx="332.7" cy="85.5" r="1.7" fill="var(--bump)"/>
+    <circle cx="325.8" cy="89.5" r="1.7" fill="var(--bump)"/>
+    <circle cx="318.8" cy="93.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="311.8" cy="97.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="304.9" cy="101.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="297.9" cy="105.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="290.9" cy="109.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="283.9" cy="113.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="277.0" cy="117.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="270.0" cy="121.7" r="1.7" fill="var(--bump)"/>
+    <polygon points="194.3,85.5 262.0,124.6 262.0,115.4 194.3,76.3" fill="var(--die-l)"/>
+    <polygon points="335.7,82.0 262.0,124.6 262.0,115.4 335.7,72.8" fill="var(--die-r)"/>
+    <polygon points="268.0,33.8 335.7,72.8 262.0,115.4 194.3,76.3" fill="var(--die-b)"/>
+    <polygon points="268.0,39.5 294.9,55.0 265.0,72.3 238.1,56.8" fill="var(--tile)"/>
+    <polygon points="268.0,42.9 273.1,45.9 267.0,49.4 261.9,46.5" fill="var(--pe)"/>
+    <polygon points="259.7,47.7 264.8,50.7 258.7,54.2 253.6,51.3" fill="var(--pe)"/>
+    <polygon points="251.4,52.5 256.5,55.5 250.4,59.0 245.3,56.1" fill="var(--pe)"/>
+    <polygon points="275.3,47.2 280.4,50.1 274.3,53.6 269.2,50.7" fill="var(--pe)"/>
+    <polygon points="267.0,52.0 272.1,54.9 266.0,58.4 260.9,55.5" fill="var(--pe)"/>
+    <polygon points="258.7,56.8 263.8,59.7 257.7,63.2 252.6,60.3" fill="var(--pe)"/>
+    <polygon points="282.6,51.4 287.7,54.3 281.6,57.9 276.5,54.9" fill="var(--pe)"/>
+    <polygon points="274.3,56.2 279.4,59.1 273.3,62.7 268.2,59.7" fill="var(--pe)"/>
+    <polygon points="266.0,61.0 271.1,63.9 265.0,67.4 259.9,64.5" fill="var(--pe)"/>
+    <polygon points="234.1,59.1 261.0,74.6 231.2,91.8 204.3,76.3" fill="var(--tile)"/>
+    <polygon points="234.1,62.5 239.3,65.5 233.2,69.0 228.0,66.0" fill="var(--pe)"/>
+    <polygon points="225.8,67.3 231.0,70.2 224.9,73.8 219.7,70.8" fill="var(--pe)"/>
+    <polygon points="217.5,72.1 222.7,75.0 216.6,78.6 211.4,75.6" fill="var(--pe)"/>
+    <polygon points="241.5,66.7 246.6,69.7 240.5,73.2 235.3,70.2" fill="var(--pe)"/>
+    <polygon points="233.2,71.5 238.3,74.5 232.2,78.0 227.0,75.0" fill="var(--pe)"/>
+    <polygon points="224.9,76.3 230.0,79.3 223.9,82.8 218.7,79.8" fill="var(--pe)"/>
+    <polygon points="248.8,70.9 253.9,73.9 247.8,77.4 242.6,74.5" fill="var(--pe)"/>
+    <polygon points="240.5,75.7 245.6,78.7 239.5,82.2 234.3,79.3" fill="var(--pe)"/>
+    <polygon points="232.2,80.5 237.3,83.5 231.2,87.0 226.0,84.0" fill="var(--pe)"/>
+    <polygon points="298.9,57.3 325.8,72.8 295.9,90.1 269.0,74.6" fill="var(--tile)"/>
+    <polygon points="298.9,60.8 304.0,63.7 297.9,67.3 292.8,64.3" fill="var(--pe)"/>
+    <polygon points="290.6,65.6 295.7,68.5 289.6,72.0 284.5,69.1" fill="var(--pe)"/>
+    <polygon points="282.3,70.4 287.4,73.3 281.3,76.8 276.2,73.9" fill="var(--pe)"/>
+    <polygon points="306.2,65.0 311.3,67.9 305.2,71.5 300.1,68.5" fill="var(--pe)"/>
+    <polygon points="297.9,69.8 303.0,72.7 296.9,76.3 291.8,73.3" fill="var(--pe)"/>
+    <polygon points="289.6,74.6 294.7,77.5 288.6,81.1 283.5,78.1" fill="var(--pe)"/>
+    <polygon points="313.5,69.2 318.6,72.2 312.5,75.7 307.4,72.7" fill="var(--pe)"/>
+    <polygon points="305.2,74.0 310.3,77.0 304.2,80.5 299.1,77.5" fill="var(--pe)"/>
+    <polygon points="296.9,78.8 302.0,81.7 295.9,85.3 290.8,82.3" fill="var(--pe)"/>
+    <polygon points="265.0,76.9 291.9,92.4 262.0,109.6 235.1,94.1" fill="var(--tile)"/>
+    <polygon points="265.0,80.3 270.1,83.3 264.0,86.8 258.9,83.9" fill="var(--pe)"/>
+    <polygon points="256.7,85.1 261.8,88.1 255.7,91.6 250.6,88.6" fill="var(--pe)"/>
+    <polygon points="248.4,89.9 253.5,92.9 247.4,96.4 242.3,93.4" fill="var(--pe)"/>
+    <polygon points="272.3,84.5 277.4,87.5 271.3,91.0 266.2,88.1" fill="var(--pe)"/>
+    <polygon points="264.0,89.3 269.1,92.3 263.0,95.8 257.9,92.9" fill="var(--pe)"/>
+    <polygon points="255.7,94.1 260.8,97.1 254.7,100.6 249.6,97.7" fill="var(--pe)"/>
+    <polygon points="279.6,88.8 284.7,91.7 278.6,95.2 273.5,92.3" fill="var(--pe)"/>
+    <polygon points="271.3,93.6 276.4,96.5 270.3,100.0 265.2,97.1" fill="var(--pe)"/>
+    <polygon points="263.0,98.3 268.1,101.3 262.0,104.8 256.9,101.9" fill="var(--pe)"/>
+    <polygon points="268.0,33.8 335.7,72.8 262.0,115.4 194.3,76.3" fill="var(--heat)" class="heat"/>
+    <line class="tsv" x1="204.3" y1="129.2" x2="204.3" y2="82.1"/>
+    <line class="tsv" x1="218.2" y1="137.2" x2="218.2" y2="90.1"/>
+    <line class="tsv" x1="232.2" y1="145.3" x2="232.2" y2="98.1"/>
+    <line class="tsv" x1="246.1" y1="153.3" x2="246.1" y2="106.2"/>
+    <line class="sig" x1="316.8" y1="135.5" x2="344.7" y2="151.6"/>
+    <line class="sig" x1="306.8" y1="141.3" x2="334.7" y2="157.4"/>
+    <line class="sig" x1="296.9" y1="147.0" x2="324.8" y2="163.1"/>
+    <line class="sig" x1="286.9" y1="152.8" x2="314.8" y2="168.9"/>
+    <line class="sig" x1="277.0" y1="158.5" x2="304.9" y2="174.6"/>
+    <circle cx="290.9" cy="185.5" r="1.7" fill="var(--bump)"/>
+    <circle cx="297.9" cy="189.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="304.9" cy="193.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="311.8" cy="197.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="318.8" cy="201.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="325.8" cy="205.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="332.7" cy="209.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="339.7" cy="213.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="404.4" cy="178.6" r="1.7" fill="var(--bump)"/>
+    <circle cx="397.5" cy="182.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="390.5" cy="186.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="383.5" cy="190.7" r="1.7" fill="var(--bump)"/>
+    <circle cx="376.6" cy="194.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="369.6" cy="198.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="362.6" cy="202.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="355.6" cy="206.8" r="1.7" fill="var(--bump)"/>
+    <circle cx="348.7" cy="210.8" r="1.7" fill="var(--bump)"/>
+    <polygon points="287.9,182.1 341.7,213.2 341.7,201.7 287.9,170.6" fill="var(--c2-l)"/>
+    <polygon points="407.4,175.2 341.7,213.2 341.7,201.7 407.4,163.7" fill="var(--c2-r)"/>
+    <polygon points="353.7,132.7 407.4,163.7 341.7,201.7 287.9,170.6" fill="var(--c2-top)"/>
+    <polygon points="353.7,138.4 373.6,149.9 347.7,164.8 327.8,153.3" fill="var(--c2-tile)"/>
+    <polygon points="353.7,141.8 356.4,143.5 351.7,146.2 348.9,144.6" fill="var(--c2-pe)"/>
+    <polygon points="346.7,145.9 349.5,147.5 344.7,150.2 341.9,148.6" fill="var(--c2-pe)"/>
+    <polygon points="339.7,149.9 342.5,151.5 337.7,154.3 334.9,152.7" fill="var(--c2-pe)"/>
+    <polygon points="358.6,144.7 361.4,146.3 356.6,149.1 353.9,147.5" fill="var(--c2-pe)"/>
+    <polygon points="351.7,148.8 354.5,150.4 349.7,153.1 346.9,151.5" fill="var(--c2-pe)"/>
+    <polygon points="344.7,152.8 347.5,154.4 342.7,157.1 339.9,155.5" fill="var(--c2-pe)"/>
+    <polygon points="363.6,147.6 366.4,149.2 361.6,152.0 358.8,150.4" fill="var(--c2-pe)"/>
+    <polygon points="356.6,151.6 359.4,153.2 354.7,156.0 351.9,154.4" fill="var(--c2-pe)"/>
+    <polygon points="349.7,155.7 352.5,157.3 347.7,160.0 344.9,158.4" fill="var(--c2-pe)"/>
+    <polygon points="323.8,155.7 343.7,167.2 317.8,182.1 297.9,170.6" fill="var(--c2-tile)"/>
+    <polygon points="323.8,159.1 326.6,160.7 321.8,163.5 319.0,161.9" fill="var(--c2-pe)"/>
+    <polygon points="316.8,163.1 319.6,164.7 314.8,167.5 312.0,165.9" fill="var(--c2-pe)"/>
+    <polygon points="309.8,167.2 312.6,168.8 307.8,171.5 305.1,169.9" fill="var(--c2-pe)"/>
+    <polygon points="328.8,162.0 331.5,163.6 326.8,166.3 324.0,164.7" fill="var(--c2-pe)"/>
+    <polygon points="321.8,166.0 324.6,167.6 319.8,170.4 317.0,168.8" fill="var(--c2-pe)"/>
+    <polygon points="314.8,170.0 317.6,171.6 312.8,174.4 310.0,172.8" fill="var(--c2-pe)"/>
+    <polygon points="333.7,164.8 336.5,166.5 331.7,169.2 329.0,167.6" fill="var(--c2-pe)"/>
+    <polygon points="326.8,168.9 329.6,170.5 324.8,173.2 322.0,171.6" fill="var(--c2-pe)"/>
+    <polygon points="319.8,172.9 322.6,174.5 317.8,177.3 315.0,175.7" fill="var(--c2-pe)"/>
+    <polygon points="377.6,152.2 397.5,163.7 371.6,178.7 351.7,167.2" fill="var(--c2-tile)"/>
+    <polygon points="377.6,155.7 380.3,157.3 375.6,160.0 372.8,158.4" fill="var(--c2-pe)"/>
+    <polygon points="370.6,159.7 373.4,161.3 368.6,164.0 365.8,162.4" fill="var(--c2-pe)"/>
+    <polygon points="363.6,163.7 366.4,165.3 361.6,168.1 358.8,166.5" fill="var(--c2-pe)"/>
+    <polygon points="382.5,158.5 385.3,160.1 380.5,162.9 377.8,161.3" fill="var(--c2-pe)"/>
+    <polygon points="375.6,162.5 378.4,164.2 373.6,166.9 370.8,165.3" fill="var(--c2-pe)"/>
+    <polygon points="368.6,166.6 371.4,168.2 366.6,170.9 363.8,169.3" fill="var(--c2-pe)"/>
+    <polygon points="387.5,161.4 390.3,163.0 385.5,165.8 382.7,164.2" fill="var(--c2-pe)"/>
+    <polygon points="380.5,165.4 383.3,167.0 378.6,169.8 375.8,168.2" fill="var(--c2-pe)"/>
+    <polygon points="373.6,169.4 376.4,171.1 371.6,173.8 368.8,172.2" fill="var(--c2-pe)"/>
+    <polygon points="347.7,169.4 367.6,180.9 341.7,195.9 321.8,184.4" fill="var(--c2-tile)"/>
+    <polygon points="347.7,172.9 350.5,174.5 345.7,177.3 342.9,175.7" fill="var(--c2-pe)"/>
+    <polygon points="340.7,176.9 343.5,178.5 338.7,181.3 335.9,179.7" fill="var(--c2-pe)"/>
+    <polygon points="333.7,180.9 336.5,182.6 331.7,185.3 329.0,183.7" fill="var(--c2-pe)"/>
+    <polygon points="352.7,175.8 355.4,177.4 350.7,180.1 347.9,178.5" fill="var(--c2-pe)"/>
+    <polygon points="345.7,179.8 348.5,181.4 343.7,184.2 340.9,182.6" fill="var(--c2-pe)"/>
+    <polygon points="338.7,183.8 341.5,185.4 336.7,188.2 333.9,186.6" fill="var(--c2-pe)"/>
+    <polygon points="357.6,178.7 360.4,180.3 355.6,183.0 352.9,181.4" fill="var(--c2-pe)"/>
+    <polygon points="350.7,182.7 353.5,184.3 348.7,187.0 345.9,185.4" fill="var(--c2-pe)"/>
+    <polygon points="343.7,186.7 346.5,188.3 341.7,191.1 338.9,189.5" fill="var(--c2-pe)"/>
+    <path class="leader" d="M248.1 45.2 L118.0 34.0"/>
+    <circle cx="248.1" cy="45.2" r="2.4" class="leader-dot"/>
+    <text class="lbl" x="112.0" y="38.0" text-anchor="end">3D chiplet stack</text>
+    <path class="leader" d="M212.2 109.6 L118.0 154.0"/>
+    <circle cx="212.2" cy="109.6" r="2.4" class="leader-dot"/>
+    <text class="lbl" x="112.0" y="158.0" text-anchor="end">TSVs</text>
+    <path class="leader" d="M397.5 158.0 L478.0 96.0"/>
+    <circle cx="397.5" cy="158.0" r="2.4" class="leader-dot"/>
+    <text class="lbl" x="484.0" y="100.0" text-anchor="start">2D chiplet</text>
+    <path class="leader" d="M317.8 152.2 L478.0 24.0"/>
+    <circle cx="317.8" cy="152.2" r="2.4" class="leader-dot"/>
+    <text class="lbl" x="484.0" y="28.0" text-anchor="start">2.5D interconnect</text>
+    <path class="leader" d="M369.6 240.8 L478.0 254.0"/>
+    <circle cx="369.6" cy="240.8" r="2.4" class="leader-dot"/>
+    <text class="lbl" x="484.0" y="258.0" text-anchor="start">Package substrate</text>
   </svg>
-  <figcaption>Illustration of a 2.5D package with in-memory-computing chiplets, the kind of system HISIM models.</figcaption>
+  <figcaption>After Fig. 1 of the HISIM paper: a 3D chiplet stack and a 2D chiplet joined by 2.5D interconnect.</figcaption>
 </figure>
